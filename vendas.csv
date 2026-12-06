@@ -1,0 +1,19 @@
+tipo,produto,categoria,valor,quantidade,data,origem
+online,Teclado,Informática,59.99,2,2026-04-01,Amazon
+fisica,Rato,Informática,24.99,1,2026-04-02,Loja Lisboa
+online,Monitor,Informática,299.99,1,2026-04-03,PCComponentes
+fisica,Cadeira,Escritório,149.99,1,2026-04-04,Loja Setúbal
+online,Auscultadores,Informática,79.50,3,2026-04-05,Amazon
+fisica,Secretária,Escritório,199.00,1,2026-04-06,Loja Lisboa
+online,SSD 1TB,Informática,89.90,2,2026-04-07,PCComponentes
+fisica,Candeeiro,Escritório,34.99,2,2026-04-08,Loja Porto
+online,Webcam,Informática,49.99,1,2026-04-09,Amazon
+fisica,Estante,Escritório,89.50,1,2026-04-10,Loja Setúbal
+online,Tablet,Informática,329.00,1,2026-04-11,PCComponentes
+fisica,Suporte Monitor,Informática,19.99,2,2026-04-12,Loja Lisboa
+online,Pen 64GB,Informática,12.50,5,2026-04-13,Amazon
+fisica,Caderno,Escritório,4.99,10,2026-04-14,Loja Porto
+online,Impressora,Informática,159.00,1,2026-04-15,PCComponentes
+fisica,Caneta,Escritório,1.50,20,2026-04-16,Loja Lisboa
+online,Router Wi-Fi,Informática,79.00,1,2026-04-17,Amazon
+fisica,Mesa,Escritório,249.00,1,2026-04-18,Loja Setúbal
